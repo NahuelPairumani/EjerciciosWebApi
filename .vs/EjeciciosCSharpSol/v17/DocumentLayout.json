@@ -1,0 +1,256 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\controllers\\tareacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\controllers\\tareacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\pedidorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\pedidorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\itemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\itemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\calcularrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\calcularrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\calculadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\calculadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\icalculadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\icalculadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\gerente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\gerente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\stackrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\stackrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\helpers\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\helpers\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|c:\\users\\usuario\\desktop\\actual\\web_i\\tareas\\ejecicioscsharpsol\\ejecicioscsharp\\ejecicioscsharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2C3428EF-A57E-41CE-BC83-B1A82CB4A126}|EjeciciosCSharp\\EjeciciosCSharp.csproj|solutionrelative:ejecicioscsharp\\ejecicioscsharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 253,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Usuario.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:40:07.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CalcularRequest.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\CalcularRequest.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\CalcularRequest.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\CalcularRequest.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\CalcularRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:01:53.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Calculadora.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Calculadora.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\Calculadora.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Calculadora.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\Calculadora.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:59:49.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICalculadora.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\ICalculadora.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\ICalculadora.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\ICalculadora.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\ICalculadora.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:58:40.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Gerente.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Gerente.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\Gerente.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Gerente.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\Gerente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:53:23.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Empleado.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\Empleado.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Empleado.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:51:06.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Producto.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:47:18.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StackRequest.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\StackRequest.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\StackRequest.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\StackRequest.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\StackRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:32:29.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JsonHelper.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Helpers\\JsonHelper.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Helpers\\JsonHelper.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Helpers\\JsonHelper.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Helpers\\JsonHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:21:24.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Persona.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\Persona.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\Persona.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:19:39.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EjeciciosCSharp.csproj",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\EjeciciosCSharp.csproj",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\EjeciciosCSharp.csproj",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\EjeciciosCSharp.csproj",
+              "RelativeToolTip": "EjeciciosCSharp\\EjeciciosCSharp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T08:19:14.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TareaController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Controllers\\TareaController.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Controllers\\TareaController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Controllers\\TareaController.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Controllers\\TareaController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:18:12.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoRequest.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\PedidoRequest.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\PedidoRequest.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\PedidoRequest.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\PedidoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:23:13.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ItemRequest.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\ItemRequest.cs",
+              "RelativeDocumentMoniker": "EjeciciosCSharp\\Models\\ItemRequest.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Actual\\Web_I\\Tareas\\EjeciciosCSharpSol\\EjeciciosCSharp\\Models\\ItemRequest.cs",
+              "RelativeToolTip": "EjeciciosCSharp\\Models\\ItemRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:11:25.545Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

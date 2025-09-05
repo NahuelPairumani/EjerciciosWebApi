@@ -1,0 +1,174 @@
+[
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "AgregarItem",
+    "RelativePath": "api/Tarea/agregar-item",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EjeciciosCSharp.Models.ItemRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "AtenderPedido",
+    "RelativePath": "api/Tarea/atender-pedido",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "Calcular",
+    "RelativePath": "api/Tarea/calcular",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EjeciciosCSharp.Models.CalcularRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "ContarPalabras",
+    "RelativePath": "api/Tarea/contar-palabras",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "texto",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "ObtenerEmpleados",
+    "RelativePath": "api/Tarea/empleados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "EncolarPedido",
+    "RelativePath": "api/Tarea/encolar-pedido",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EjeciciosCSharp.Models.PedidoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "ObtenerProductos",
+    "RelativePath": "api/Tarea/productos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "StackOperaciones",
+    "RelativePath": "api/Tarea/stack",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EjeciciosCSharp.Models.StackRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "Traducir",
+    "RelativePath": "api/Tarea/traducir/{palabra}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "palabra",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "UsuariosOrdenados",
+    "RelativePath": "api/Tarea/usuarios/ordenados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.TareaController",
+    "Method": "ValidarEdad",
+    "RelativePath": "api/Tarea/validar-edad/{edad}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "edad",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EjeciciosCSharp.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EjeciciosCSharp.WeatherForecast, EjeciciosCSharp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+@EjeciciosCSharp_HostAddress = http://localhost:5021
+
+GET {{EjeciciosCSharp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
